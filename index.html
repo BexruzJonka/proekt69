@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Document</title>
+<link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+
+<body class="bg-black pt-3">
+
+
+
+
+<form action="" id="form" class="max-w-[800px] bg-yellow-300 p-3 rounded mx-auto mb-4">
+ <input id="search" class="input input-secondary" type="search" placeholder="Search your pokemons">
+  <select name="" id="select">
+    <option value="a-z">A-Z</option>
+    <option value="z-a">Z-A</option>
+  </select>
+
+ <button class="btn btn-primary" type="submit">Search</button>
+</form>
+
+
+
+
+<div class="max-w-[1300px] mx-auto w-full px-4 ">
+
+<ul id="list" class="flex flex-wrap justify-between items-center gap-5"></ul>
+
+</div>
+
+
+
+
+
+<script src="./pokemons.js"></script>
+<script src="./main.js"></script>
+
+
+</body>
+</html>
